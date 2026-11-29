@@ -19,20 +19,21 @@
 ---
 
 <!-- ================================ ABOUT ME ================================ -->
+
 <h2 align="center">About Me</h2>
 
 <p align="center">
-I bridge the gap between data and business decisions. For me, the magic happens when the math informs the marketing.
-<br/>
+  I bridge the gap between data and business decisions. For me, the magic happens when the math informs the marketing.
 </p>
 
 <p align="center">
-<b>Main focus:</b> Data Science and Data Analysis
-<br/>
-<b>Also exploring:</b> Business Analyst, Product Analyst, ML Engineer
+  <b>Core Interests:</b> Data Science, Data Analytics & Machine Learning
+  <br/>
+  <b>Exploring:</b> Business Analytics, Product Analytics & AI-driven Decision-Making
 </p>
 
 ---
+
 
 <!-- =============================== TECH STACK =============================== -->
 <h2 align="center">Tech Stack</h2>
@@ -45,7 +46,7 @@ I bridge the gap between data and business decisions. For me, the magic happens 
 </p>
 
 <p align="center">
-<b>Libraries</b>
+<b>Libraries & Frameworks</b>
 <br/>
 <a><img src="https://img.shields.io/badge/Pandas-00664C?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /></a>
 <a><img src="https://img.shields.io/badge/NumPy-00664C?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /></a>
@@ -63,7 +64,7 @@ I bridge the gap between data and business decisions. For me, the magic happens 
 </p>
 
 <p align="center">
-<b>Tools</b>
+<b>Tools & Platforms</b>
 <br/>
 <a><img src="https://img.shields.io/badge/Jupyter-00664C?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></a>
 <a><img src="https://img.shields.io/badge/Google_Colab-00664C?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" /></a>
@@ -75,60 +76,57 @@ I bridge the gap between data and business decisions. For me, the magic happens 
 
 ---
 
-<!-- ========================= FEATURED PROJECTS (HIDDEN) =========================
-     To show this section later:
-       1. Delete the first line of the hidden block below (the one that says
-          HIDDEN BLOCK STARTS) and the closing line made of two dashes and
-          a greater-than sign
-       2. Replace the bracketed text with your real project details
-       3. Copy a project block to add more projects
-     ============================================================================ -->
-
-<!-- HIDDEN BLOCK STARTS ON THIS LINE: delete this line to show the section
+<!-- ============================== FEATURED PROJECTS ============================== -->
 <h2 align="center">Featured Projects</h2>
 
 <p align="center">
-<b>[Project Name]</b>
-<br/>
-[Brief explanation]
-<br/>
-Tech Stack: [Technologies Used] | <a href="[URL]">GitHub</a> | <a href="[URL]">Live Demo</a>
+  <b>01. Customer Lifetime Value Analysis</b>
+  <br/>
+  Exploring customer purchasing behaviour, lifetime value, segmentation, and sales trends to uncover actionable business insights.
+  <br/>
+  <b>Tech:</b> Python | Pandas | NumPy | Matplotlib | Seaborn
+  <br/>
+  <a href="https://github.com/kavyasreeraparthi/Customer-Lifetime-Value-Analysis">View Project →</a>
 </p>
 
 <p align="center">
-<b>[Project Name]</b>
-<br/>
-[Brief explanation]
-<br/>
-Tech Stack: [Technologies Used] | <a href="[URL]">GitHub</a> | <a href="[URL]">Live Demo</a>
+  <b>02. Retail Demand Forecasting</b>
+  <br/>
+  Forecasting retail demand and exploring inventory optimization using time-series analysis and predictive modelling.
+  <br/>
+  <b>Tech:</b> Python | Pandas | ARIMA | Holt-Winters
+  <br/>
+  <a href="https://github.com/kavyasreeraparthi/Retail-Demand-Forecasting">View Project →</a>
 </p>
 
 <p align="center">
-<b>[Project Name]</b>
-<br/>
-[Brief explanation]
-<br/>
-Tech Stack: [Technologies Used] | <a href="[URL]">GitHub</a> | <a href="[URL]">Live Demo</a>
+  <b>03. Smart Exosuit – Renal Monitoring</b>
+  <br/>
+  Developing a wearable IoT prototype integrating sensor data acquisition, wireless communication, data processing, and real-time monitoring.
+  <br/>
+  <b>Tech:</b> Python | ESP8266 | IoT | PyQt6 | Sensor Data Processing
+  <br/>
+  <a href="https://github.com/kavyasreeraparthi/smart-exosuit-renal-monitoring">View Project →</a>
 </p>
 
 ---
--->
+
 
 <!-- ============================== ACHIEVEMENTS ============================== -->
-<h2 align="center">Achievements</h2>
+<h2 align="center">Achievements & Experience</h2>
 
 <p align="center">
-Research Intern @ IIT Jodhpur
-<br/>
-Siemens Data Science Master Internship
-<br/>
-Top 5% in NPTEL: Human-Computer Interfaces (IIT Guwahati) and Joy of Computing with Python (IIT Madras)
-<br/>
-AICTE Data Analytics Process Automation Virtual Internship (Alteryx)
-<br/>
-Top Hackathons: IBM GenAI, Amaravati Quantum Valley, Tata Imagination Challenge 2025, Smart India Hackathon, IIM Visakhapatnam Idea to Impact
-<br/>
-Organising Lead, IEEE Student Branch
+  <b>Research Intern</b> — BIRD Lab, IIT Jodhpur
+  <br/>
+  <b>Siemens Data Science Master Internship</b>
+  <br/>
+  <b>Academic Excellence</b> — Top 5% in NPTEL: Human-Computer Interfaces (IIT Guwahati) and Joy of Computing with Python (IIT Madras)
+  <br/>
+  <b>AICTE Virtual Internship</b> — Data Analytics Process Automation (Alteryx)
+  <br/>
+  <b>Hackathons & Innovation Challenges</b> — IBM GenAI, Amaravati Quantum Valley, Tata Imagination Challenge 2025, Smart India Hackathon, IIM Visakhapatnam Idea to Impact
+  <br/>
+  <b>Leadership</b> — Organising Lead, IEEE Student Branch
 </p>
 
 ---
