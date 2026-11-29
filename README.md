@@ -5,11 +5,6 @@
      1. Create a public repo named exactly: kavyasreeraparthi
      2. Upload this README.md at the root of that repo
      3. Upload hero.svg into a folder called assets  (assets/hero.svg)
-
-     PALETTE: green 00664C and gold D4AF37 only. Keep new badges to these two
-     (tech badges are green with white text; connect badges are green with a gold tip).
-     NOTE: images are wrapped in empty <a> tags on purpose so they do not
-     open as image links when clicked. Keep that wrapper when editing.
      =================================================================== -->
 
 <p align="center">
@@ -26,7 +21,7 @@
   I bridge the gap between data and business decisions. For me, the magic happens when the math informs the marketing.
 </p>
 
-<p align="center">
+<p>
   <b>Core Interests:</b> Data Science, Data Analytics & Machine Learning
   <br/>
   <b>Exploring:</b> Business Analytics, Product Analytics & AI-driven Decision-Making
@@ -79,7 +74,7 @@
 <!-- ============================== FEATURED PROJECTS ============================== -->
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">
+<p>
   <b>01. Customer Lifetime Value Analysis</b>
   <br/>
   Exploring customer purchasing behaviour, lifetime value, segmentation, and sales trends to uncover actionable business insights.
@@ -89,7 +84,7 @@
   <a href="https://github.com/kavyasreeraparthi/Customer-Lifetime-Value-Analysis">View Project →</a>
 </p>
 
-<p align="center">
+<p>
   <b>02. Retail Demand Forecasting</b>
   <br/>
   Forecasting retail demand and exploring inventory optimization using time-series analysis and predictive modelling.
@@ -99,7 +94,7 @@
   <a href="https://github.com/kavyasreeraparthi/Retail-Demand-Forecasting">View Project →</a>
 </p>
 
-<p align="center">
+<p>
   <b>03. Smart Exosuit – Renal Monitoring</b>
   <br/>
   Developing a wearable IoT prototype integrating sensor data acquisition, wireless communication, data processing, and real-time monitoring.
@@ -115,7 +110,7 @@
 <!-- ============================== ACHIEVEMENTS ============================== -->
 <h2 align="center">Achievements & Experience</h2>
 
-<p align="center">
+<p>
   <b>Research Intern</b> — BIRD Lab, IIT Jodhpur
   <br/>
   <b>Siemens Data Science Master Internship</b>
